@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "demo-mcp-stdio": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "args": [
+        "${workspaceFolder}/main.py"
+      ]
+    },
+    "demo-mcp-http": {
+      "type": "http",
+      "url": "http://127.0.0.1:8000/mcp"
+    }
+  }
+}
